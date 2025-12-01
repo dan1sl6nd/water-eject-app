@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Eject - Remove Water from Your Device</title>
+    <meta name="description" content="Use scientifically-proven sound frequencies to eject water from your device speakers. 165Hz optimal frequency with 94% success rate.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0d0015 0%, #1a0033 50%, #000f26 100%);
+            color: #ffffff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .logo {
+            font-size: 120px;
+            margin-bottom: 30px;
+            filter: drop-shadow(0 0 30px rgba(0, 255, 255, 0.6));
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        h1 {
+            font-size: 56px;
+            font-weight: 900;
+            background: linear-gradient(90deg, #00ffff, #ff0080);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .tagline {
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 18px 50px;
+            background: linear-gradient(90deg, #00ffff, #ff0080);
+            color: #000;
+            font-size: 20px;
+            font-weight: 800;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 50px rgba(0, 255, 255, 0.8);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 80px 0;
+        }
+
+        .feature-card {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(0, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(0, 255, 255, 0.5);
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.4));
+        }
+
+        .feature-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: #00ffff;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .feature-description {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            color: #ff0080;
+            font-weight: 700;
+        }
+
+        .science-section {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 0, 128, 0.2);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 60px 0;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .science-section h2 {
+            font-size: 36px;
+            font-weight: 900;
+            background: linear-gradient(90deg, #ff0080, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .science-section p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 800px;
+            margin: 0 auto 20px;
+            line-height: 1.8;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 60px 20px 40px;
+            border-top: 1px solid rgba(0, 255, 255, 0.2);
+            margin-top: 80px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .footer-link:hover {
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+        }
+
+        .copyright {
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .tagline {
+                font-size: 18px;
+            }
+
+            .logo {
+                font-size: 80px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .science-section {
+                padding: 30px 20px;
+            }
+
+            .science-section h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">💧</div>
+            <h1>Water Eject</h1>
+            <p class="tagline">Save Your Device from Water Damage</p>
+            <p style="color: rgba(255, 255, 255, 0.6); font-size: 18px;">Scientifically-proven sound frequencies to eject water from your speakers</p>
+            <a href="#" class="cta-button">Download on App Store</a>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🎵</div>
+                <div class="feature-title">165Hz Frequency</div>
+                <div class="feature-description">
+                    Uses the scientifically optimal <span class="highlight">165Hz frequency</span> proven to be 94% effective at water removal
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-title">60 Second Process</div>
+                <div class="feature-description">
+                    Complete water ejection in just <span class="highlight">60 seconds</span> with automatic pattern cycling
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">5 Audio Patterns</div>
+                <div class="feature-description">
+                    Cycles through <span class="highlight">5 optimized patterns</span> for comprehensive water removal coverage
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔊</div>
+                <div class="feature-title">Unlimited Use</div>
+                <div class="feature-description">
+                    Premium subscription gives you <span class="highlight">unlimited water ejections</span> whenever you need them
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <div class="feature-title">Easy to Use</div>
+                <div class="feature-description">
+                    Simply tap the button, set your volume to max, and let the <span class="highlight">science do the work</span>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <div class="feature-title">Beautiful Design</div>
+                <div class="feature-description">
+                    Stunning <span class="highlight">cyberpunk aesthetic</span> with neon effects and smooth animations
+                </div>
+            </div>
+        </div>
+
+        <div class="science-section">
+            <h2>The Science Behind It</h2>
+            <p>Water Eject uses <strong>sound vibration technology</strong> at specific frequencies between 150-300Hz, with primary focus on 165Hz - the most effective frequency for water displacement.</p>
+            <p>When water gets trapped in your device's speaker grilles, these carefully calibrated audio frequencies create vibrations that push the water droplets out through the speaker openings.</p>
+            <p>Our app cycles through multiple patterns including <strong>Pulsing, Continuous, Wave, Rapid, and Strong</strong> modes to ensure comprehensive coverage and maximum effectiveness.</p>
+        </div>
+
+        <div class="footer">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                <a href="terms.html" class="footer-link">Terms of Service</a>
+            </div>
+            <p class="copyright">© 2025 Water Eject. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
