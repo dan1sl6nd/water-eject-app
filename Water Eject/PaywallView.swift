@@ -259,8 +259,7 @@ struct PaywallView: View {
 
                             HStack(spacing: 16) {
                                 Button("Terms") {
-                                    // Handle terms - add your terms URL
-                                    if let url = URL(string: "https://yourwebsite.com/terms") {
+                                    if let url = URL(string: "https://dan1sl6nd.github.io/water-eject-app/terms.html") {
                                         UIApplication.shared.open(url)
                                     }
                                 }
@@ -271,8 +270,7 @@ struct PaywallView: View {
                                     .foregroundColor(.white.opacity(0.3))
 
                                 Button("Privacy") {
-                                    // Handle privacy - add your privacy URL
-                                    if let url = URL(string: "https://yourwebsite.com/privacy") {
+                                    if let url = URL(string: "https://dan1sl6nd.github.io/water-eject-app/privacy.html") {
                                         UIApplication.shared.open(url)
                                     }
                                 }
