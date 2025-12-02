@@ -93,7 +93,7 @@
               "locale" : "en_US"
             }
           ],
-          "productID" : "com.watereject.weekly",
+          "productID" : "com.dan1sland.watereject.weekly",
           "recurringSubscriptionPeriod" : "P1W",
           "referenceName" : "Weekly Subscription",
           "subscriptionGroupID" : "21522773",
@@ -118,7 +118,7 @@
               "locale" : "en_US"
             }
           ],
-          "productID" : "com.watereject.yearly",
+          "productID" : "com.dan1sland.watereject.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
           "referenceName" : "Yearly Subscription",
           "subscriptionGroupID" : "21522773",

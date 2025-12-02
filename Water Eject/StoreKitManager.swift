@@ -12,8 +12,8 @@ import Combine
 @MainActor
 class StoreKitManager: ObservableObject {
     // Product IDs - IMPORTANT: Update these with your actual App Store Connect product IDs
-    static let weeklySubscriptionID = "com.watereject.weekly"
-    static let yearlySubscriptionID = "com.watereject.yearly"
+    static let weeklySubscriptionID = "com.dan1sland.watereject.weekly"
+    static let yearlySubscriptionID = "com.dan1sland.watereject.yearly"
 
     @Published private(set) var products: [Product] = []
     @Published private(set) var purchasedProductIDs = Set<String>()
